@@ -1,0 +1,37 @@
+id,date,account,source,description,amount,reference
+T001,2026-01-01,checking,Orchid,Orchid PAYROLL ACH,3500,
+T002,2026-01-15,checking,Orchid,Orchid PAYROLL ACH,3500,
+T003,2026-01-18,checking,Personal,OWN XFER,-2000,X1
+T004,2026-01-18,savings,Personal,OWN XFER,2000,X1
+T005,2026-01-18,checking,Store,Store PURCHASE REFUND,30,
+T006,2026-01-18,checking,Shop,Shop CARD PURCHASE,-131,
+T007,2026-02-01,checking,Orchid,Orchid PAYROLL ACH,3500,
+T008,2026-02-15,checking,Orchid,Orchid PAYROLL ACH,3500,
+T009,2026-02-18,checking,Personal,OWN XFER,-2000,X2
+T010,2026-02-18,savings,Personal,OWN XFER,2000,X2
+T011,2026-02-18,checking,Store,Store PURCHASE REFUND,31,
+T012,2026-02-18,checking,Shop,Shop CARD PURCHASE,-132,
+T013,2026-03-01,checking,Orchid,Orchid PAYROLL ACH,3500,
+T014,2026-03-15,checking,Orchid,Orchid PAYROLL ACH,3500,
+T015,2026-03-18,checking,Personal,OWN XFER,-2000,X3
+T016,2026-03-18,savings,Personal,OWN XFER,2000,X3
+T017,2026-03-18,checking,Store,Store PURCHASE REFUND,32,
+T018,2026-03-18,checking,Shop,Shop CARD PURCHASE,-133,
+T019,2026-04-01,checking,Orchid,Orchid PAYROLL ACH,3500,
+T020,2026-04-15,checking,Orchid,Orchid PAYROLL ACH,3500,
+T021,2026-04-18,checking,Personal,OWN XFER,-2000,X4
+T022,2026-04-18,savings,Personal,OWN XFER,2000,X4
+T023,2026-04-18,checking,Store,Store PURCHASE REFUND,33,
+T024,2026-04-18,checking,Shop,Shop CARD PURCHASE,-134,
+T025,2026-05-01,checking,Orchid,Orchid PAYROLL ACH,3500,
+T026,2026-05-15,checking,Orchid,Orchid PAYROLL ACH,3500,
+T027,2026-05-18,checking,Personal,OWN XFER,-2000,X5
+T028,2026-05-18,savings,Personal,OWN XFER,2000,X5
+T029,2026-05-18,checking,Store,Store PURCHASE REFUND,34,
+T030,2026-05-18,checking,Shop,Shop CARD PURCHASE,-135,
+T031,2026-06-01,checking,Orchid,Orchid PAYROLL ACH,3500,
+T032,2026-06-15,checking,Orchid,Orchid PAYROLL ACH,3500,
+T033,2026-06-18,checking,Personal,OWN XFER,-2000,X6
+T034,2026-06-18,savings,Personal,OWN XFER,2000,X6
+T035,2026-06-18,checking,Store,Store PURCHASE REFUND,35,
+T036,2026-06-18,checking,Shop,Shop CARD PURCHASE,-136,

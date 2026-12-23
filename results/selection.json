@@ -1,0 +1,17 @@
+[
+  {
+    "depth": 5,
+    "development": {
+      "accuracy": 0.9764,
+      "macro_f1": 0.971401355075417
+    },
+    "training": {
+      "accuracy": 0.8582276422764228,
+      "macro_f1": 0.828979301892486
+    },
+    "natural_train": {
+      "accuracy": 0.9795357142857143,
+      "macro_f1": 0.975955332690378
+    }
+  }
+]

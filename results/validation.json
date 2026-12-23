@@ -1,0 +1,223 @@
+{
+  "sha256": "afe23c0878810fa4e4238f00331b4cdb1ef4978f581dce06d11aa755ec68d8ac",
+  "original_fit": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "original": {
+    "generic": {
+      "n": 270,
+      "old_errors": 182,
+      "new_errors": 39
+    },
+    "informative": {
+      "n": 1730,
+      "old_errors": 100,
+      "new_errors": 4
+    },
+    "first": {
+      "n": 200,
+      "old_errors": 36,
+      "new_errors": 13
+    },
+    "overall": {
+      "n": 2000,
+      "old_errors": 282,
+      "new_errors": 43
+    },
+    "history_removed": {
+      "accuracy": 0.9235,
+      "macro_f1": 0.9230473215248676
+    },
+    "owner_ci95": [
+      [
+        0.962,
+        0.9915
+      ],
+      [
+        0.9436158090683178,
+        0.9905848280493447
+      ]
+    ],
+    "new": {
+      "accuracy": 0.9785,
+      "macro_f1": 0.9718843040965411
+    },
+    "old": {
+      "accuracy": 0.859,
+      "macro_f1": 0.8331785967797161
+    }
+  },
+  "fresh": {
+    "generic": {
+      "n": 2010,
+      "old_errors": 1014,
+      "new_errors": 433
+    },
+    "informative": {
+      "n": 17990,
+      "old_errors": 3708,
+      "new_errors": 1
+    },
+    "first": {
+      "n": 2000,
+      "old_errors": 501,
+      "new_errors": 99
+    },
+    "overall": {
+      "n": 20000,
+      "old_errors": 4722,
+      "new_errors": 434
+    },
+    "per_seed": [
+      {
+        "accuracy": 0.9865,
+        "macro_f1": 0.984415323415988
+      },
+      {
+        "accuracy": 0.9805,
+        "macro_f1": 0.9749785158654848
+      },
+      {
+        "accuracy": 0.986,
+        "macro_f1": 0.9845938891674442
+      },
+      {
+        "accuracy": 0.9755,
+        "macro_f1": 0.9713858407022591
+      },
+      {
+        "accuracy": 0.985,
+        "macro_f1": 0.9847463107144477
+      },
+      {
+        "accuracy": 0.9665,
+        "macro_f1": 0.9631408365225796
+      },
+      {
+        "accuracy": 0.985,
+        "macro_f1": 0.9794277762607813
+      },
+      {
+        "accuracy": 0.974,
+        "macro_f1": 0.9712076198175681
+      },
+      {
+        "accuracy": 0.959,
+        "macro_f1": 0.9517269685517012
+      },
+      {
+        "accuracy": 0.985,
+        "macro_f1": 0.9785597660150216
+      }
+    ],
+    "history_removed": {
+      "accuracy": 0.94755,
+      "macro_f1": 0.9485859771145683
+    },
+    "owner_ci95": [
+      [
+        0.97285,
+        0.9833525
+      ],
+      [
+        0.9675455499524633,
+        0.9808295426907601
+      ]
+    ],
+    "new": {
+      "accuracy": 0.9783,
+      "macro_f1": 0.9745364981951495
+    },
+    "old": {
+      "accuracy": 0.7639,
+      "macro_f1": 0.7266801903181537
+    }
+  },
+  "shift": {
+    "generic": {
+      "n": 2100,
+      "old_errors": 1383,
+      "new_errors": 1122
+    },
+    "informative": {
+      "n": 17900,
+      "old_errors": 9247,
+      "new_errors": 760
+    },
+    "first": {
+      "n": 2000,
+      "old_errors": 958,
+      "new_errors": 309
+    },
+    "overall": {
+      "n": 20000,
+      "old_errors": 10630,
+      "new_errors": 1882
+    },
+    "per_seed": [
+      {
+        "accuracy": 0.922,
+        "macro_f1": 0.921441241435621
+      },
+      {
+        "accuracy": 0.8935,
+        "macro_f1": 0.8961650479156269
+      },
+      {
+        "accuracy": 0.893,
+        "macro_f1": 0.8917151087624766
+      },
+      {
+        "accuracy": 0.908,
+        "macro_f1": 0.9135353148792502
+      },
+      {
+        "accuracy": 0.915,
+        "macro_f1": 0.9170026380421098
+      },
+      {
+        "accuracy": 0.9085,
+        "macro_f1": 0.9039441769282812
+      },
+      {
+        "accuracy": 0.93,
+        "macro_f1": 0.9274963848306127
+      },
+      {
+        "accuracy": 0.8975,
+        "macro_f1": 0.9009482511460927
+      },
+      {
+        "accuracy": 0.895,
+        "macro_f1": 0.8961854599425325
+      },
+      {
+        "accuracy": 0.8965,
+        "macro_f1": 0.8959236854610254
+      }
+    ],
+    "history_removed": {
+      "accuracy": 0.8452,
+      "macro_f1": 0.8607488844560596
+    },
+    "owner_ci95": [
+      [
+        0.89421875,
+        0.91565
+      ],
+      [
+        0.8947033538605976,
+        0.9162914126290675
+      ]
+    ],
+    "new": {
+      "accuracy": 0.9059,
+      "macro_f1": 0.9064651222183384
+    },
+    "old": {
+      "accuracy": 0.4685,
+      "macro_f1": 0.3816465524539169
+    }
+  }
+}

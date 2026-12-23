@@ -1,0 +1,7 @@
+Python 3.12 • Chromium on Linux • verified live run IDs
+Regular payroll SUPPORTED 4200000
+Split payroll SUPPORTED 4200000
+Variable gig earnings NEEDS_REVIEW 1486800
+Internal transfers SUPPORTED 4200000
+Unresolved mismatch NEEDS_REVIEW 4100000
+Upload case 5 passed 2026-06-15 expected $3,500.00, observed $2,500.00. Gap $1,000.00. Records T022.

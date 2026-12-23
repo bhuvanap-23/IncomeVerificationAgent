@@ -1,0 +1,423 @@
+{
+  "run_id": "a319fa119d44429bb758ccdee77f4ae1",
+  "time": "2026-12-23T21:37:25.748+00:00",
+  "mode": "Local rules",
+  "checks": [],
+  "issues": [
+    "Missing pay statements",
+    "Provide earnings statements for non-payroll receipts"
+  ],
+  "status": "NEEDS_REVIEW",
+  "annual_gross": null,
+  "summary": {
+    "monthly": {
+      "2026-01": 136800,
+      "2026-02": 302800,
+      "2026-03": 176800,
+      "2026-04": 398800,
+      "2026-05": 210800,
+      "2026-06": 260800
+    },
+    "earned": 1486800,
+    "salary": 0,
+    "frequency": "unknown",
+    "annual_net": null,
+    "cv": 0.3484,
+    "pairs": [],
+    "issues": []
+  },
+  "events": [
+    {
+      "time": "2026-12-23T21:37:25.710+00:00",
+      "agent": "Transactions",
+      "action": "MiniLM + XGBoost",
+      "outcome": "24 rows"
+    },
+    {
+      "time": "2026-12-23T21:37:25.735+00:00",
+      "agent": "Income",
+      "action": "Group credits and check transfers",
+      "outcome": "unknown"
+    },
+    {
+      "time": "2026-12-23T21:37:25.740+00:00",
+      "agent": "Documents",
+      "action": "Cross-check pay statements",
+      "outcome": "0 pages, 2 flags"
+    },
+    {
+      "time": "2026-12-23T21:37:25.741+00:00",
+      "agent": "Investigation",
+      "action": "get_income_transactions",
+      "outcome": "{\"income_rows\": 12}"
+    },
+    {
+      "time": "2026-12-23T21:37:25.741+00:00",
+      "agent": "Investigation",
+      "action": "get_paystub_details",
+      "outcome": "{\"pages\": 0}"
+    },
+    {
+      "time": "2026-12-23T21:37:25.741+00:00",
+      "agent": "Investigation",
+      "action": "compare_paystub_and_deposits",
+      "outcome": "{\"outcomes\": {}}"
+    },
+    {
+      "time": "2026-12-23T21:37:25.741+00:00",
+      "agent": "Investigation",
+      "action": "get_linked_accounts",
+      "outcome": "{\"accounts\": 1}"
+    },
+    {
+      "time": "2026-12-23T21:37:25.741+00:00",
+      "agent": "Investigation",
+      "action": "detect_split_salary",
+      "outcome": "{\"split_pages\": []}"
+    },
+    {
+      "time": "2026-12-23T21:37:25.741+00:00",
+      "agent": "Investigation",
+      "action": "detect_internal_transfers",
+      "outcome": "{\"pairs\": 0}"
+    },
+    {
+      "time": "2026-12-23T21:37:25.741+00:00",
+      "agent": "Investigation",
+      "action": "calculate_income_stability",
+      "outcome": "{\"cv\": 0.3484}"
+    },
+    {
+      "time": "2026-12-23T21:37:25.741+00:00",
+      "agent": "Investigation",
+      "action": "identify_missing_pay_periods",
+      "outcome": "{\"missing_deposits\": [], \"irregular_cadence\": true}"
+    },
+    {
+      "time": "2026-12-23T21:37:25.744+00:00",
+      "agent": "Reporting",
+      "action": "Local rules",
+      "outcome": "NEEDS_REVIEW"
+    }
+  ],
+  "findings": {
+    "E1": "$14,868.00 in observed earnings deposits across 6 calendar months. These are not gross income.",
+    "R1": "Missing pay statements",
+    "R2": "Provide earnings statements for non-payroll receipts"
+  },
+  "stubs": [],
+  "transactions": [
+    {
+      "id": "T001",
+      "date": "2026-01-01",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "628",
+      "reference": "",
+      "cents": 62800,
+      "category": "gig",
+      "confidence": 0.9979475140571594,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T002",
+      "date": "2026-01-15",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "740",
+      "reference": "",
+      "cents": 74000,
+      "category": "gig",
+      "confidence": 0.9990924596786499,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T003",
+      "date": "2026-01-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "30",
+      "reference": "",
+      "cents": 3000,
+      "category": "refund",
+      "confidence": 0.9974977374076843,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T004",
+      "date": "2026-01-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-131",
+      "reference": "",
+      "cents": -13100,
+      "category": "other",
+      "confidence": 0.9993578791618347,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T005",
+      "date": "2026-02-01",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "1458",
+      "reference": "",
+      "cents": 145800,
+      "category": "gig",
+      "confidence": 0.9995319843292236,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T006",
+      "date": "2026-02-15",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "1570",
+      "reference": "",
+      "cents": 157000,
+      "category": "gig",
+      "confidence": 0.9995759129524231,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T007",
+      "date": "2026-02-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "31",
+      "reference": "",
+      "cents": 3100,
+      "category": "refund",
+      "confidence": 0.9975347518920898,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T008",
+      "date": "2026-02-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-132",
+      "reference": "",
+      "cents": -13200,
+      "category": "other",
+      "confidence": 0.9987986087799072,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T009",
+      "date": "2026-03-01",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "828",
+      "reference": "",
+      "cents": 82800,
+      "category": "gig",
+      "confidence": 0.9996466636657715,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T010",
+      "date": "2026-03-15",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "940",
+      "reference": "",
+      "cents": 94000,
+      "category": "gig",
+      "confidence": 0.9998039603233337,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T011",
+      "date": "2026-03-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "32",
+      "reference": "",
+      "cents": 3200,
+      "category": "refund",
+      "confidence": 0.9983762502670288,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T012",
+      "date": "2026-03-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-133",
+      "reference": "",
+      "cents": -13300,
+      "category": "other",
+      "confidence": 0.9974250793457031,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T013",
+      "date": "2026-04-01",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "1938",
+      "reference": "",
+      "cents": 193800,
+      "category": "gig",
+      "confidence": 0.9997758269309998,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T014",
+      "date": "2026-04-15",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "2050",
+      "reference": "",
+      "cents": 205000,
+      "category": "gig",
+      "confidence": 0.9998074173927307,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T015",
+      "date": "2026-04-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "33",
+      "reference": "",
+      "cents": 3300,
+      "category": "refund",
+      "confidence": 0.998314619064331,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T016",
+      "date": "2026-04-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-134",
+      "reference": "",
+      "cents": -13400,
+      "category": "other",
+      "confidence": 0.9964613318443298,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T017",
+      "date": "2026-05-01",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "998",
+      "reference": "",
+      "cents": 99800,
+      "category": "gig",
+      "confidence": 0.9998112320899963,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T018",
+      "date": "2026-05-15",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "1110",
+      "reference": "",
+      "cents": 111000,
+      "category": "gig",
+      "confidence": 0.9998019337654114,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T019",
+      "date": "2026-05-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "34",
+      "reference": "",
+      "cents": 3400,
+      "category": "refund",
+      "confidence": 0.9979403614997864,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T020",
+      "date": "2026-05-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-135",
+      "reference": "",
+      "cents": -13500,
+      "category": "other",
+      "confidence": 0.9964131712913513,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T021",
+      "date": "2026-06-01",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "1248",
+      "reference": "",
+      "cents": 124800,
+      "category": "gig",
+      "confidence": 0.9997541308403015,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T022",
+      "date": "2026-06-15",
+      "account": "checking",
+      "source": "Fleet",
+      "description": "Fleet DRIVER PAYOUT",
+      "amount": "1360",
+      "reference": "",
+      "cents": 136000,
+      "category": "gig",
+      "confidence": 0.9997726082801819,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T023",
+      "date": "2026-06-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "35",
+      "reference": "",
+      "cents": 3500,
+      "category": "refund",
+      "confidence": 0.9982666969299316,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T024",
+      "date": "2026-06-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-136",
+      "reference": "",
+      "cents": -13600,
+      "category": "other",
+      "confidence": 0.9971504807472229,
+      "treatment": "excluded"
+    }
+  ]
+}

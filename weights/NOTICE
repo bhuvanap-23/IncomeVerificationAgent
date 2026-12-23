@@ -1,0 +1,5 @@
+sentence-transformers/all-MiniLM-L6-v2
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+Apache License 2.0 (LICENSE). Original tokenizer.json and onnx/model_quint8_avx2.onnx
+distributed unmodified. Runtime applies attention-masked mean pooling and L2 normalization.
+The classifier.ubj file is trained separately by ml.py on generated records.

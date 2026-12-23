@@ -1,0 +1,32 @@
+[
+  {
+    "depth": 4,
+    "development": {
+      "accuracy": 0.976,
+      "macro_f1": 0.9706024178395616
+    },
+    "training": {
+      "accuracy": 0.8330740740740741,
+      "macro_f1": 0.7975149115998951
+    },
+    "natural_train": {
+      "accuracy": 0.9786071428571429,
+      "macro_f1": 0.9747199397138329
+    }
+  },
+  {
+    "depth": 5,
+    "development": {
+      "accuracy": 0.976,
+      "macro_f1": 0.9707314894528677
+    },
+    "training": {
+      "accuracy": 0.8396759259259259,
+      "macro_f1": 0.8054134343463076
+    },
+    "natural_train": {
+      "accuracy": 0.9798571428571429,
+      "macro_f1": 0.9761965774227214
+    }
+  }
+]

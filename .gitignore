@@ -1,0 +1,10 @@
+.env
+.venv/
+*.sqlite*
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+.venv312/
+.bootstrap/
+.python-runtime/

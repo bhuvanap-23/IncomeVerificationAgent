@@ -1,0 +1,666 @@
+{
+  "run_id": "074beeb6f1914bb997ef071a0b60d385",
+  "time": "2026-12-23T21:37:26.196+00:00",
+  "mode": "Local rules",
+  "checks": [
+    {
+      "page": "P1",
+      "date": "2026-01-01",
+      "status": "matched",
+      "ids": [
+        "T001"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P2",
+      "date": "2026-01-15",
+      "status": "matched",
+      "ids": [
+        "T002"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P3",
+      "date": "2026-02-01",
+      "status": "matched",
+      "ids": [
+        "T005"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P4",
+      "date": "2026-02-15",
+      "status": "matched",
+      "ids": [
+        "T006"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P5",
+      "date": "2026-03-01",
+      "status": "matched",
+      "ids": [
+        "T009"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P6",
+      "date": "2026-03-15",
+      "status": "matched",
+      "ids": [
+        "T010"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P7",
+      "date": "2026-04-01",
+      "status": "matched",
+      "ids": [
+        "T013"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P8",
+      "date": "2026-04-15",
+      "status": "matched",
+      "ids": [
+        "T014"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P9",
+      "date": "2026-05-01",
+      "status": "matched",
+      "ids": [
+        "T017"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P10",
+      "date": "2026-05-15",
+      "status": "matched",
+      "ids": [
+        "T018"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P11",
+      "date": "2026-06-01",
+      "status": "matched",
+      "ids": [
+        "T021"
+      ],
+      "expected": 350000,
+      "observed": 350000
+    },
+    {
+      "page": "P12",
+      "date": "2026-06-15",
+      "status": "mismatch",
+      "ids": [
+        "T022"
+      ],
+      "expected": 350000,
+      "observed": 250000
+    }
+  ],
+  "issues": [
+    "P12 mismatch. Check payroll allocation and missing accounts.",
+    "Unverified salary deposits T022"
+  ],
+  "status": "NEEDS_REVIEW",
+  "annual_gross": 12000000,
+  "summary": {
+    "monthly": {
+      "2026-01": 700000,
+      "2026-02": 700000,
+      "2026-03": 700000,
+      "2026-04": 700000,
+      "2026-05": 700000,
+      "2026-06": 600000
+    },
+    "earned": 4100000,
+    "salary": 4100000,
+    "frequency": "semimonthly",
+    "annual_net": 8200000,
+    "cv": 0.0545,
+    "pairs": [],
+    "issues": []
+  },
+  "events": [
+    {
+      "time": "2026-12-23T21:37:26.056+00:00",
+      "agent": "Transactions",
+      "action": "MiniLM + XGBoost",
+      "outcome": "24 rows"
+    },
+    {
+      "time": "2026-12-23T21:37:26.080+00:00",
+      "agent": "Income",
+      "action": "Group credits and check transfers",
+      "outcome": "semimonthly"
+    },
+    {
+      "time": "2026-12-23T21:37:26.186+00:00",
+      "agent": "Documents",
+      "action": "Cross-check pay statements",
+      "outcome": "12 pages, 2 flags"
+    },
+    {
+      "time": "2026-12-23T21:37:26.190+00:00",
+      "agent": "Investigation",
+      "action": "get_income_transactions",
+      "outcome": "{\"income_rows\": 12}"
+    },
+    {
+      "time": "2026-12-23T21:37:26.190+00:00",
+      "agent": "Investigation",
+      "action": "get_paystub_details",
+      "outcome": "{\"pages\": 12}"
+    },
+    {
+      "time": "2026-12-23T21:37:26.190+00:00",
+      "agent": "Investigation",
+      "action": "compare_paystub_and_deposits",
+      "outcome": "{\"outcomes\": {\"P1\": \"matched\", \"P2\": \"matched\", \"P3\": \"matched\", \"P4\": \"matched\", \"P5\": \"matched\", \"P6\": \"matched\", \"P7\": \"matched\", \"P8\": \"matched\", \"P9\": \"matched\", \"P10\": \"matched\", \"P11\": \"matched\", \"P12\": \"mismatch\"}}"
+    },
+    {
+      "time": "2026-12-23T21:37:26.190+00:00",
+      "agent": "Investigation",
+      "action": "get_linked_accounts",
+      "outcome": "{\"accounts\": 1}"
+    },
+    {
+      "time": "2026-12-23T21:37:26.190+00:00",
+      "agent": "Investigation",
+      "action": "detect_split_salary",
+      "outcome": "{\"split_pages\": []}"
+    },
+    {
+      "time": "2026-12-23T21:37:26.190+00:00",
+      "agent": "Investigation",
+      "action": "detect_internal_transfers",
+      "outcome": "{\"pairs\": 0}"
+    },
+    {
+      "time": "2026-12-23T21:37:26.190+00:00",
+      "agent": "Investigation",
+      "action": "calculate_income_stability",
+      "outcome": "{\"cv\": 0.0545}"
+    },
+    {
+      "time": "2026-12-23T21:37:26.190+00:00",
+      "agent": "Investigation",
+      "action": "identify_missing_pay_periods",
+      "outcome": "{\"missing_deposits\": [], \"irregular_cadence\": false}"
+    },
+    {
+      "time": "2026-12-23T21:37:26.192+00:00",
+      "agent": "Reporting",
+      "action": "Local rules",
+      "outcome": "NEEDS_REVIEW"
+    }
+  ],
+  "findings": {
+    "E1": "$41,000.00 in observed earnings deposits across 6 calendar months. These are not gross income.",
+    "P12": "2026-06-15 expected $3,500.00, observed $2,500.00. Gap $1,000.00. Records T022.",
+    "R1": "P12 mismatch. Check payroll allocation and missing accounts.",
+    "R2": "Unverified salary deposits T022"
+  },
+  "stubs": [
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P1",
+      "date": "2026-01-01",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P2",
+      "date": "2026-01-15",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P3",
+      "date": "2026-02-01",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P4",
+      "date": "2026-02-15",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P5",
+      "date": "2026-03-01",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P6",
+      "date": "2026-03-15",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P7",
+      "date": "2026-04-01",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P8",
+      "date": "2026-04-15",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P9",
+      "date": "2026-05-01",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P10",
+      "date": "2026-05-15",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P11",
+      "date": "2026-06-01",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    },
+    {
+      "gross": 500000,
+      "taxes": 100000,
+      "deductions": 50000,
+      "net": 350000,
+      "id": "P12",
+      "date": "2026-06-15",
+      "employer": "Orchid",
+      "frequency": "semimonthly"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "T001",
+      "date": "2026-01-01",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.9991255402565002,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T002",
+      "date": "2026-01-15",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.999893307685852,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T003",
+      "date": "2026-01-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "30",
+      "reference": "",
+      "cents": 3000,
+      "category": "refund",
+      "confidence": 0.9974977374076843,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T004",
+      "date": "2026-01-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-131",
+      "reference": "",
+      "cents": -13100,
+      "category": "other",
+      "confidence": 0.9993578791618347,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T005",
+      "date": "2026-02-01",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.9992952346801758,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T006",
+      "date": "2026-02-15",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.9999091625213623,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T007",
+      "date": "2026-02-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "31",
+      "reference": "",
+      "cents": 3100,
+      "category": "refund",
+      "confidence": 0.9975347518920898,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T008",
+      "date": "2026-02-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-132",
+      "reference": "",
+      "cents": -13200,
+      "category": "other",
+      "confidence": 0.9987986087799072,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T009",
+      "date": "2026-03-01",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.999964714050293,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T010",
+      "date": "2026-03-15",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.999975323677063,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T011",
+      "date": "2026-03-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "32",
+      "reference": "",
+      "cents": 3200,
+      "category": "refund",
+      "confidence": 0.9983762502670288,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T012",
+      "date": "2026-03-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-133",
+      "reference": "",
+      "cents": -13300,
+      "category": "other",
+      "confidence": 0.9974250793457031,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T013",
+      "date": "2026-04-01",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.9999725818634033,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T014",
+      "date": "2026-04-15",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.9999759197235107,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T015",
+      "date": "2026-04-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "33",
+      "reference": "",
+      "cents": 3300,
+      "category": "refund",
+      "confidence": 0.998314619064331,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T016",
+      "date": "2026-04-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-134",
+      "reference": "",
+      "cents": -13400,
+      "category": "other",
+      "confidence": 0.9964613318443298,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T017",
+      "date": "2026-05-01",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.9999700784683228,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T018",
+      "date": "2026-05-15",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.9999696016311646,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T019",
+      "date": "2026-05-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "34",
+      "reference": "",
+      "cents": 3400,
+      "category": "refund",
+      "confidence": 0.9979403614997864,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T020",
+      "date": "2026-05-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-135",
+      "reference": "",
+      "cents": -13500,
+      "category": "other",
+      "confidence": 0.9964131712913513,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T021",
+      "date": "2026-06-01",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "3500",
+      "reference": "",
+      "cents": 350000,
+      "category": "salary",
+      "confidence": 0.9999698400497437,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T022",
+      "date": "2026-06-15",
+      "account": "checking",
+      "source": "Orchid",
+      "description": "Orchid PAYROLL ACH",
+      "amount": "2500",
+      "reference": "",
+      "cents": 250000,
+      "category": "salary",
+      "confidence": 0.9998893737792969,
+      "treatment": "earnings"
+    },
+    {
+      "id": "T023",
+      "date": "2026-06-18",
+      "account": "checking",
+      "source": "Store",
+      "description": "Store PURCHASE REFUND",
+      "amount": "35",
+      "reference": "",
+      "cents": 3500,
+      "category": "refund",
+      "confidence": 0.9982666969299316,
+      "treatment": "excluded"
+    },
+    {
+      "id": "T024",
+      "date": "2026-06-18",
+      "account": "checking",
+      "source": "Shop",
+      "description": "Shop CARD PURCHASE",
+      "amount": "-136",
+      "reference": "",
+      "cents": -13600,
+      "category": "other",
+      "confidence": 0.9971504807472229,
+      "treatment": "excluded"
+    }
+  ]
+}
