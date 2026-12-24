@@ -12,14 +12,11 @@ IncomeIQ begins when a user uploads bank transactions and paystubs through a Str
 
 ## Get started
 
-Unzip IncomeIQ_Mac and leave the old project intact. Stop any previous IncomeIQ server with Control+C. In Terminal, from Downloads, run
-
 ```bash
 cd ~/Downloads/IncomeIQ_Mac
 bash run.sh
 ```
-
-The script uses a separate .venv312 environment. It finds a local Python 3.12 or uses uv to download a managed 3.12 runtime inside the project. If uv is missing, the script installs it inside .bootstrap using your existing python3. This does not replace system Python. The first install needs internet access. To use Homebrew instead of an automatic runtime download, install python@3.12 before starting.
+To use Homebrew instead of an automatic runtime download, install python@3.12 before starting.
 
 Before starting the web server, the launcher calls the split payroll workflow on real input files from samples, without using saved results or external APIs. Wait for LIVE CHECK PASSED and READY. Open the printed address, normally http://127.0.0.1:8512. Keep Terminal open. Each fresh result shows a Live verification run ID. Use bash run.sh --check to test only the worker.
 
@@ -70,4 +67,4 @@ For optional API assistance copy .env.example to .env, add your key, choose an a
 
 Read [VALIDATION.md](VALIDATION.md) for the error analysis, held-out results, stress test and limitations. Model scores are uncalibrated. The 0.55 review threshold is illustrative. In case 5 the final model correctly classifies the reduced deposit as salary, while the independent statement check still requires investigation.
 
-The demo assumes verified account ownership, a single payroll employer and canonicalized sources. It cannot authenticate documents, infer missing accounts, distinguish all payroll schedules or establish income beyond the uploaded window. Different IDs with the same account, date, source and amount need review. Unlinked transfers and uncertain predictions may still cause errors. Earnings deposits can include gross gig receipts before expenses. Incomplete months can distort variability. No real banking integration, user authentication or credit decisions are included. See weights/NOTICE for MiniLM attribution.
+The demo assumes verified account ownership, a single payroll employer and canonicalized sources. It cannot authenticate documents, infer missing accounts, distinguish all payroll schedules or establish income beyond the uploaded window. Different IDs with the same account, date, source and amount need review. Unlinked transfers and uncertain predictions may still cause errors. Earnings deposits can include gross gig receipts before expenses. Incomplete months can distort variability. No real banking integration, user authentication or credit decisions are included.
