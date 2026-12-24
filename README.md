@@ -6,6 +6,8 @@ The platform identifies income sources, calculates recurring earnings, detects d
 
 ## Architecture
 
+IncomeIQ begins when a user uploads bank transactions and paystubs through a Streamlit dashboard. LangGraph orchestrates five agents, starting with transaction classification using MiniLM embeddings and XGBoost, followed by income analysis to identify recurring earnings, payment frequency and income stability. The document verification agent extracts paystub details and reconciles them against bank deposits. If discrepancies or split payments are detected, the investigation agent examines relevant evidence using optional LLM-driven tool selection. Finally, the reporting agent generates an explainable verification report, stores the results in SQLite when enabled, and displays the findings through an interactive dashboard with downloadable PDF and JSON reports.
+
 <img width="1188" height="2958" alt="image" src="https://github.com/user-attachments/assets/8709757e-03a2-44bb-b27e-8ebdf41dbc42" />
 
 ## Get started
