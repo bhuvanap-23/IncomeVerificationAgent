@@ -1,6 +1,12 @@
-# IncomeIQ v2
+# IncomeIQ
 
-A local income verification demo for a financial operations analyst. Start with **Split payroll**. A statement shows $3,500 in take-home pay, while one account receives only $2,500. Open Documents and check how P1 links to T001 and T002. Switch to Unresolved mismatch to see what happens when evidence for the last $1,000 is absent.
+IncomeIQ is an intelligent financial application that combines Machine Learning, Agentic AI and financial data analysis to automate income verification using bank transactions and paystubs.
+
+The platform identifies income sources, calculates recurring earnings, detects discrepancies across multiple bank accounts and generates explainable verification reports.
+
+## Architecture
+
+<img width="1188" height="2958" alt="image" src="https://github.com/user-attachments/assets/8709757e-03a2-44bb-b27e-8ebdf41dbc42" />
 
 ## Get started
 
